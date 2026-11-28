@@ -70,7 +70,7 @@ cvt.u32.u16 %r2,%tid.z; // 把 tid.z 零扩展到 %r2
 
 `%ntid.{x,y,z}` 的最大值如下表所示：
 
-![不同架构下 %ntid 的最大值](../../all/7.8/images/ch10/table-10.2-ntid-max.png)
+![不同架构下 %ntid 的最大值](../../all_in_one/7.8/images/ch10/table-10.2-ntid-max.png)
 
 注意事项：
 
@@ -220,7 +220,7 @@ mov.u16 %rh,%ctaid.y; // 旧代码
 
 `%nctaid.{x,y,z}` 的最大值如下表所示：
 
-![不同架构下 %nctaid 的最大值](../../all/7.8/images/ch10/table-10.7-nctaid-max.png)
+![不同架构下 %nctaid 的最大值](../../all_in_one/7.8/images/ch10/table-10.7-nctaid-max.png)
 
 注意事项：
 
@@ -914,7 +914,7 @@ mov.b32 %reg_offset1, %reserved_smem_offset_1;
 
 返回值以目标架构支持的共享内存分配单元大小的倍数表示。分配单元大小如下表所示：
 
-![共享内存分配单元大小](../../all/7.8/images/ch10/table-10.30-smem-unit.png)
+![共享内存分配单元大小](../../all_in_one/7.8/images/ch10/table-10.30-smem-unit.png)
 
 注意事项：
 

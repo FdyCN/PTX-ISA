@@ -1,6 +1,6 @@
 # PTX ISA 中文翻译归档
 
-按 PTX 版本维护完整翻译；每个版本的截图集中放在 `all/<版本>/images/`，完整版与分章版共用，避免根目录堆积图片。
+按 PTX 版本维护完整翻译；每个版本的截图集中放在 `all_in_one/<版本>/images/`，完整版与分章版共用，避免根目录堆积图片。
 
 ## 完整版本
 
@@ -28,5 +28,5 @@
 
 1. 修改根目录 `README.md`（当前工作稿）；
 2. 按 `# Chapter N.` 拆分到 `<章节目录>/7.8/NN-<slug>.md`；
-3. 全文快照写入 `all/7.8/PTX-ISA-7.8-zh.md`；
-4. 新增截图统一放到 `all/7.8/images/`，全文用 `./images/`，分章用 `../../all/7.8/images/`。
+3. 全文快照写入 `all_in_one/7.8/PTX-ISA-7.8-zh.md`；
+4. 新增截图统一放到 `all_in_one/7.8/images/`，全文用 `./images/`，分章用 `../../all_in_one/7.8/images/`。

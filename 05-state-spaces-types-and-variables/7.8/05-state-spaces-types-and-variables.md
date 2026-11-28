@@ -6,11 +6,11 @@
 
 不同的状态空间如下表所示：
 
-![Table6](../../all/7.8/images/table6.png)
+![Table6](../../all_in_one/7.8/images/table6.png)
 
 不同状态空间的性质如下表所示：
 
-![Table7](../../all/7.8/images/table7.png)
+![Table7](../../all_in_one/7.8/images/table7.png)
 
 ### 5.1.1 Register State Space
 `.reg`寄存器读写速度很快，但是数量有限制，并且不同架构的寄存器数量不一样。当寄存器使用超标时，会溢出到内存中，影响读写速度。
@@ -200,7 +200,7 @@ Done:
 寄存器变量总是一种基本类型，指令对这些类型进行操作。
 
 基本类型如下：
-![Table8](../../all/7.8/images/table8.png)
+![Table8](../../all_in_one/7.8/images/table8.png)
 
 大多数指令都有一个或多个类型说明符，用于完全指定指令的行为。操作数类型和大小将根据指令类型进行检查，以确保兼容性.
 
@@ -262,10 +262,10 @@ PTX中有一些内建的**不透明**类型来定义`texture`、`sampler`、`sur
 下面两张表列出了在两种模式下面各种成员，这些成员及其值有具体的获取方法，在纹理`HW`类中定义，以及通过API查询。
 
 - Unified Mode
-![Table9](../../all/7.8/images/table9.png)
+![Table9](../../all_in_one/7.8/images/table9.png)
 
 - Independent Mode
-![Table10](../../all/7.8/images/table10.png)
+![Table10](../../all_in_one/7.8/images/table10.png)
 
 ### 5.3.1.  Texture and Surface Properties
 上表中的`width`、`height`和`depth`表示texture\surface在每个维度的元素个数(更准确的说可以理解为像素pixel)。
@@ -274,8 +274,8 @@ PTX中有一些内建的**不透明**类型来定义`texture`、`sampler`、`sur
 
 OpenCL中的定义是被PTX支持的，所以可以参考OpenCL的定义如下：
 
-![Table11](../../all/7.8/images/table11.png)
-![Table12](../../all/7.8/images/table12.png)
+![Table11](../../all_in_one/7.8/images/table11.png)
+![Table12](../../all_in_one/7.8/images/table12.png)
 
 ### 5.3.2.  Sampler Properties
 关于sampler的属性，代表的意义如下：

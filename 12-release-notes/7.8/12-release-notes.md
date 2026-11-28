@@ -4,7 +4,7 @@
 
 PTX 发行历史如下表所示：
 
-![PTX 发行历史](../../all/7.8/images/ch12/table-12-ptx-release-history.png)
+![PTX 发行历史](../../all_in_one/7.8/images/ch12/table-12-ptx-release-history.png)
 
 ## 12.1. Changes in PTX ISA Version 7.8
 

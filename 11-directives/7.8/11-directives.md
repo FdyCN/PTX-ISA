@@ -77,21 +77,21 @@ string = { sm_90,                          // sm_9x 目标架构
 
 不同目标架构下 PTX 特性的差异如下（按架构代际列出）：
 
-![sm_90 目标特性](../../all/7.8/images/ch11/table-11.1.2-target-sm90.png)
+![sm_90 目标特性](../../all_in_one/7.8/images/ch11/table-11.1.2-target-sm90.png)
 
-![sm_80 目标特性](../../all/7.8/images/ch11/table-11.1.2-target-sm80.png)
+![sm_80 目标特性](../../all_in_one/7.8/images/ch11/table-11.1.2-target-sm80.png)
 
-![sm_70 目标特性](../../all/7.8/images/ch11/table-11.1.2-target-sm70.png)
+![sm_70 目标特性](../../all_in_one/7.8/images/ch11/table-11.1.2-target-sm70.png)
 
-![sm_60 目标特性](../../all/7.8/images/ch11/table-11.1.2-target-sm60.png)
+![sm_60 目标特性](../../all_in_one/7.8/images/ch11/table-11.1.2-target-sm60.png)
 
-![sm_50 目标特性](../../all/7.8/images/ch11/table-11.1.2-target-sm50.png)
+![sm_50 目标特性](../../all_in_one/7.8/images/ch11/table-11.1.2-target-sm50.png)
 
-![sm_30 目标特性](../../all/7.8/images/ch11/table-11.1.2-target-sm30.png)
+![sm_30 目标特性](../../all_in_one/7.8/images/ch11/table-11.1.2-target-sm30.png)
 
-![sm_20 目标特性](../../all/7.8/images/ch11/table-11.1.2-target-sm20.png)
+![sm_20 目标特性](../../all_in_one/7.8/images/ch11/table-11.1.2-target-sm20.png)
 
-![sm_10 目标特性](../../all/7.8/images/ch11/table-11.1.2-target-sm10.png)
+![sm_10 目标特性](../../all_in_one/7.8/images/ch11/table-11.1.2-target-sm10.png)
 
 纹理模式对整个模块指定，不能在模块内改变。
 
@@ -193,7 +193,7 @@ address-size = { 32, 64 };
 1. PTX ISA 1.4 及以后，参数变量在内核参数列表中声明；PTX ISA 1.0–1.3 中，参数变量在内核体中声明；
 2. PTX 对普通（非不透明类型）参数支持的最大内存大小为 4352 字节；PTX ISA 1.5 之前最大为 256 字节。CUDA 和 OpenCL 驱动对参数内存的限制如下表所示：
 
-![CUDA/OpenCL 驱动的参数内存限制](../../all/7.8/images/ch11/table-11.2.1-entry-driver-param.png)
+![CUDA/OpenCL 驱动的参数内存限制](../../all_in_one/7.8/images/ch11/table-11.2.1-entry-driver-param.png)
 
 3. 支持所有目标架构。
 

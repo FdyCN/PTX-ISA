@@ -8,8 +8,8 @@ CUDA PTX-ISA Document 中文翻译版。
 
 ## 完整版
 
-- [PTX ISA 7.8 中文全文](all/7.8/PTX-ISA-7.8-zh.md)
-- [归档索引](all/README.md)
+- [PTX ISA 7.8 中文全文](all_in_one/7.8/PTX-ISA-7.8-zh.md)
+- [归档索引](all_in_one/README.md)
 
 ## 分章导航
 
@@ -31,7 +31,7 @@ CUDA PTX-ISA Document 中文翻译版。
 ## 目录结构
 
 ```text
-all/
+all_in_one/
   README.md
   7.8/
     PTX-ISA-7.8-zh.md      # 完整翻译
@@ -49,8 +49,8 @@ all/
     12-release-notes.md
 ```
 
-- `all/<版本>/`：完整翻译，`images/` 为该版本截图；
-- `<章节目录>/<版本>/`：分章翻译，引用 `all/<版本>/images/`；
+- `all_in_one/<版本>/`：完整翻译，`images/` 为该版本截图；
+- `<章节目录>/<版本>/`：分章翻译，引用 `all_in_one/<版本>/images/`；
 - 根目录 `README.md` 只作为导航和说明，不再承载正文与截图。
 
 ## 翻译范围
@@ -74,10 +74,10 @@ all/
 
 ## 维护方式
 
-1. 在 `all/` 下按 PTX 版本新增目录，例如 `all/8.0/`；
+1. 在 `all_in_one/` 下按 PTX 版本新增目录，例如 `all_in_one/8.0/`；
 2. 在各章节目录下新增对应版本目录，例如 `09-instruction-set/8.0/`；
-3. 每个版本目录的截图统一放在 `all/<版本>/images/`；
-4. 更新根目录的完整版、分章导航表格和 [归档索引](all/README.md)。
+3. 每个版本目录的截图统一放在 `all_in_one/<版本>/images/`；
+4. 更新根目录的完整版、分章导航表格和 [归档索引](all_in_one/README.md)。
 
 ## License
 

@@ -41,12 +41,12 @@ Packed数据如`.fp16x2`，访问的是物理内存上连续的两个`fp16`数�
 ## 8.4.  Operation types
 操作类型大致可以分为下表所示的一些类：
 
-![Table17](../../all/7.8/images/table17.png)
+![Table17](../../all_in_one/7.8/images/table17.png)
 
 ## 8.5.  Scope
 每一条**强操作**都必须表明作用域，这些作用域有：
 
-![Table18](../../all/7.8/images/table18.png)
+![Table18](../../all_in_one/7.8/images/table18.png)
 
 需要注意的是`warp`并不是作用域，`CTA`则是内存一致性模型中的拥有最小线程集合的作用域。
 
@@ -171,19 +171,19 @@ operations F1 and F2, if F1 precedes F2 in causality order, then F1 must precede
 ### 8.10.3.  Atomicity
 关于原子性，直接看下图所示的对比，就可以略知一二。
 
-![fig5](../../all/7.8/images/fig5.png)
+![fig5](../../all_in_one/7.8/images/fig5.png)
 
 ### 8.10.4.  No Thin Air
 没太理解这部分，上个图先：
 
-![fig6](../../all/7.8/images/fig6.png)
+![fig6](../../all_in_one/7.8/images/fig6.png)
 
 文档中有一句话说的是：" Only the values x == 0 and y == 0 are allowed to satisfy this cycle."
 
 ### 8.10.5.  Sequential Consistency Per Location 
 直接上图，可能更直观：
 
-![fig7](../../all/7.8/images/fig7.png)
+![fig7](../../all_in_one/7.8/images/fig7.png)
 
 上图的意思我理解就是，无论T2执行顺序再T1前还是T1之后，T2中R2读取的值始终与R1是保持一致的。
 
@@ -192,9 +192,9 @@ operations F1 and F2, if F1 precedes F2 in causality order, then F1 must precede
 
 对应的描述暂时不翻译了，只能意会不能言传：
 
-![fig8](../../all/7.8/images/fig8.png)
+![fig8](../../all_in_one/7.8/images/fig8.png)
 
-![fig9](../../all/7.8/images/fig9.png)
+![fig9](../../all_in_one/7.8/images/fig9.png)
 
-![fig10](../../all/7.8/images/fig10.png)
+![fig10](../../all_in_one/7.8/images/fig10.png)
 

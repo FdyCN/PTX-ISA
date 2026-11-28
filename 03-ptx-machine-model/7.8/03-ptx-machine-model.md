@@ -1,7 +1,7 @@
 # Chapter 3. PTX Machine Model
 ## 3.1 A Set of SIMT Multiprocessors 
 GPU硬件模型如下图所示：
-![Figure4](../../all/7.8/images/fig4.png)
+![Figure4](../../all_in_one/7.8/images/fig4.png)
 
 ## 3.2 Independent Thread Scheduling
 在`Volta`架构之前，一个warp内的32个线程因为共用一个程序计数器，通过active mask来区别active thread。

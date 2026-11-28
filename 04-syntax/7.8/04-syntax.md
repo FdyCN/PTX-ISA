@@ -34,7 +34,7 @@ start:  mov.b32 r1, %tid.x;
 ### 4.3.1 Directive Statements
 PTX中支持的编译器指示如下表所示：
 
-![Table1](../../all/7.8/images/table1.png)
+![Table1](../../all_in_one/7.8/images/table1.png)
 
 【PS】可以看到如`.reg`、`pragma`等常用的编译指示关键字。
 
@@ -47,7 +47,7 @@ PTX中支持的编译器指示如下表所示：
 
 指令关键字如下表所示：
 
-![Table2](../../all/7.8/images/table2.png)
+![Table2](../../all_in_one/7.8/images/table2.png)
 
 ## 4.4 Identifiers
 用户定义的标识符，服从C++的规则，字母或者下划线开头，或者以`$`开头。
@@ -58,7 +58,7 @@ PTX支持以`%`为前缀的变量，用于避免命名冲突，如：用户定�
 
 PTX以`%`为前缀预定义了一个常量和一小部分特殊寄存器，如下表所示：
 
-![Table3](../../all/7.8/images/table3.png)
+![Table3](../../all_in_one/7.8/images/table3.png)
 
 其中`WARP_SZ`表明了目标设备的warp大小，默认值都是32。
 
@@ -111,7 +111,7 @@ mov.f32 $f3, 0F3f800000; // 1.0, 表示：$f3 = 1.0;
 
 常量表达式中的优先级顺序**从上到下**如小表所示，第一行执行优先级最高，同一行的优先级相同，对于多个一元操作求值的话是**从右向左**的顺序，而二元操作是**从左向右**：
 
-![Table4](../../all/7.8/images/table4.png)
+![Table4](../../all_in_one/7.8/images/table4.png)
 
 ### 4.5.5 Integer Constant Expression Evaluation
 整型常量表达式，在编译时有一套规则进行推导。这些规则基于C中的规则，但它们已被简化为只适用于64位整数，并且在所有情况下都**完全定义了行为**。（可以理解为不会有二义性的表达式）
@@ -142,5 +142,5 @@ mov.f32 $f3, 0F3f800000; // 1.0, 表示：$f3 = 1.0;
 ### 4.5.6  Summary of Constant Expression Evaluation
 下表总结了常量表达式的推导规则：
 
-![Table5](../../all/7.8/images/table5.png)
+![Table5](../../all_in_one/7.8/images/table5.png)
 

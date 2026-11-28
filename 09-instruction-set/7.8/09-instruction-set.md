@@ -51,14 +51,14 @@ L1: ...
 #### 9.3.1.1.  Integer and Bit-Size Comparisons
 
 直接上图：
-![table19](../../all/7.8/images/table19.png)
+![table19](../../all_in_one/7.8/images/table19.png)
 
 #### 9.3.1.2.  Floating Point Comparisons
-![table20](../../all/7.8/images/table20.png)
+![table20](../../all_in_one/7.8/images/table20.png)
 
-![table21](../../all/7.8/images/table21.png)
+![table21](../../all_in_one/7.8/images/table21.png)
 
-![table22](../../all/7.8/images/table22.png)
+![table22](../../all_in_one/7.8/images/table22.png)
 
 ### 9.3.2.  Manipulating Predicates
 条件判断值可以由如下的指令计算和操作，如：`and`, `or`, `xor`, `not`, `mov`。
@@ -92,7 +92,7 @@ cvt.f32.u16 d, a; // convert 16-bit unsigned to 32-bit float
 3. 浮点类型只有在大小相同的情况下才一致。也就是说，它们必须完全匹配（完全匹配的意思应该是指，符号位-指数位-精度位的大小均一致）。
 
 关于类型检测规则如下表所示：
-![table32](../../all/7.8/images/table23.png)
+![table32](../../all_in_one/7.8/images/table23.png)
 
 ### 9.4.1.  Operand Size Exceeding Instruction-Type Size
 为了方便起见，`ld`、`st`和`cvt`指令允许源操作数和目标操作数比指令类型更宽，这样就可以使用常规宽度寄存器加载、存储和转换较窄的值。
@@ -100,7 +100,7 @@ cvt.f32.u16 d, a; // convert 16-bit unsigned to 32-bit float
 当源操作数的位数超过了指令大小，源数据会被截断处理(chopped)。
 
 数据之间转换的情况如下表所示，需要注意的是某些指令对于某些类型是不支持的，如：`cvt`指令不支持`bX`类型的指令。
-![table24](../../all/7.8/images/table24.png)
+![table24](../../all_in_one/7.8/images/table24.png)
 
 上表中的注意事项总结如下：
 1. 源寄存器大小必须大于或等于指令类型大小；
@@ -110,7 +110,7 @@ cvt.f32.u16 d, a; // convert 16-bit unsigned to 32-bit float
 
 对于目标寄存器，当目标操作数的大小超过指令类型的大小时，目标数据将被零扩展(zero-extend)或符号扩展(sign-extend)到目标寄存器的大小。如果对应的指令类型是带符号整数，则数据是带**符号扩展**;否则，数据为**零扩展**。
 
-![table25](../../all/7.8/images/table25.png)
+![table25](../../all_in_one/7.8/images/table25.png)
 
 上表中的注意事项基本与源操作数类型转换中的一样，不再赘述。
 
@@ -595,7 +595,7 @@ madc.hi.u32     r3,r5,r7,r3;  // r3+=(r5*r7).[63:32]+carry-in
 ### 9.7.3. Floating-Point Instructions
 对于浮点指令支持的一些情况，先上如下一个表格：
 
-![table26](../../all/7.8/images/table26.png)
+![table26](../../all_in_one/7.8/images/table26.png)
 
 #### 9.7.3.1. Floating Point Instructions: testp
 该指令了用于测试浮点数的性质。
@@ -1691,10 +1691,10 @@ I\Od的优化也是HPC中很重要的一环，所以这章应该是划重点的�
 从`sm_20`及以上，缓存操作具有如下的定义和行为
 
 缓存读取指令：
-![Table27](../../all/7.8/images/table27.png)
+![Table27](../../all_in_one/7.8/images/table27.png)
 
 缓存写回指令：
-![Table28](../../all/7.8/images/table28.png)
+![Table28](../../all_in_one/7.8/images/table28.png)
 
 #### 9.7.8.2. Cache Eviction Priority Hints
 从PTX 7.4开始，加入了可选的缓存退出优先级提示，用于缓存读写，需要`sm_70`以上架构。
@@ -1702,7 +1702,7 @@ I\Od的优化也是HPC中很重要的一环，所以这章应该是划重点的�
 该提示只用于`.global`内存空间的地址。
 
 缓存读写的退出有优先级提示指令如下：
-![Table29](../../all/7.8/images/table29.png)
+![Table29](../../all_in_one/7.8/images/table29.png)
 
 #### 9.7.8.3. Data Movement and Conversion Instructions: mov
 设置寄存器的值，源操作数可以是：寄存器变量、立即数、global\local\shared内存空间中的non-generic地址
@@ -1894,10 +1894,10 @@ prmt.b32.f4e  r1, r2, r3, r4;
 ```
 
 源操作数c是一个16bit的选择器，每4-bit控制目标操作数的一个字节的选择。
-![Table30](../../all/7.8/images/table30.png)
+![Table30](../../all_in_one/7.8/images/table30.png)
 
 拥有的模式如下：
-![Table31](../../all/7.8/images/table31.png)
+![Table31](../../all_in_one/7.8/images/table31.png)
 
 注意事项：
 1. PTX 2.0中被引入
@@ -2389,7 +2389,7 @@ cvt.rn.f16x2.e4m3x2 d, a;             // unpack a, convert two .e4m3 values to p
 
 注意事项：
 （直接上图吧，不想敲了...）
-![image_tmp](../../all/7.8/images/image_tmp.png)
+![image_tmp](../../all_in_one/7.8/images/image_tmp.png)
 
 
 #### 9.7.8.19. Data Movement and Conversion Instructions: cvt.pack
@@ -2817,7 +2817,7 @@ tex.3d.v4.s32.s32 {r1,r2,r3,r4}|p, [tex_a,{f1,f2,f3,f4}];
 
 注意事项：
 直接上图吧，不赘述了
-![image_9_7](../../all/7.8/images/image_9_7.png)
+![image_9_7](../../all_in_one/7.8/images/image_9_7.png)
 
 #### 9.7.9.4. Texture Instructions: tld4
 原文：Perform a texture fetch of the 4-texel bilerp footprint.
@@ -2851,7 +2851,7 @@ txq.level.width.b32 %r1, [tex_A], %r_lod;
 指令描述：
 源操作数`a`是一个`.texref`或者`.samplerref`的变量，或者是以一个`.u64`的寄存器。
 可以查询的内容如下表所示：
-![talble32](../../all/7.8/images/table32.png)
+![talble32](../../all_in_one/7.8/images/table32.png)
 
 其中
 1. 查询texture相关属性的时候，源操作数使用`.texref`，在Unified mode下面，采样器属性也是使用`.texref`来查询，在independent mode下面，采样器属性使用`.samplerref`来查询
@@ -2994,7 +2994,7 @@ suq.width.b32       %r1, [surf_A];
 指令描述：
 指令的源操作数`a`可以是一个`.surfref`的变量或者`.u64`的寄存器
 对应可查询的属性如下所示：S
-![table33](../../all/7.8/images/table33.png)
+![table33](../../all_in_one/7.8/images/table33.png)
 
 注意事项：
 1. PTX 4.2以上支持全部特性
@@ -4071,7 +4071,7 @@ PTX 提供两种完成矩阵乘加的方式。
 
 不同指令、稀疏模式和数据类型所支持的矩阵形状如下表所示：
 
-![wmma 与 mma 支持的矩阵形状](../../all/7.8/images/mma/table-9.7.13.1-shape.png)
+![wmma 与 mma 支持的矩阵形状](../../all_in_one/7.8/images/mma/table-9.7.13.1-shape.png)
 
 对上表的几点说明：
 
@@ -4090,7 +4090,7 @@ PTX 提供两种完成矩阵乘加的方式。
 
 各数据类型下，乘数矩阵与累加器矩阵允许的类型组合如下表所示：
 
-![矩阵数据类型与累加器类型](../../all/7.8/images/mma/table-9.7.13.2-datatypes.png)
+![矩阵数据类型与累加器类型](../../all_in_one/7.8/images/mma/table-9.7.13.2-datatypes.png)
 
 需要特别注意：
 
@@ -4115,57 +4115,57 @@ warp 中的每个线程持有矩阵的一个片段（fragment）。这些片段�
 
 乘数（A 或 B）：
 
-![整型乘数 A/B 的片段](../../all/7.8/images/mma/table-9.7.13.3.1-integer-AB.png)
+![整型乘数 A/B 的片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-integer-AB.png)
 
 累加器（C 或 D）：
 
-![整型累加器 C/D 的片段](../../all/7.8/images/mma/table-9.7.13.3.1-integer-CD.png)
+![整型累加器 C/D 的片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-integer-CD.png)
 
 **浮点片段**
 
 `.f16` 乘数与累加器的片段组成如下表所示：
 
-![.f16 浮点片段](../../all/7.8/images/mma/table-9.7.13.3.1-f16.png)
+![.f16 浮点片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-f16.png)
 
 **.bf16 数据格式的浮点片段**
 
 乘数（A 或 B）：
 
-![.bf16 乘数 A/B 的片段](../../all/7.8/images/mma/table-9.7.13.3.1-bf16-AB.png)
+![.bf16 乘数 A/B 的片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-bf16-AB.png)
 
 累加器（C 或 D）：
 
-![.bf16 累加器 C/D 的片段](../../all/7.8/images/mma/table-9.7.13.3.1-bf16-CD.png)
+![.bf16 累加器 C/D 的片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-bf16-CD.png)
 
 **.tf32 数据格式的浮点片段**
 
 乘数（A 或 B）：
 
-![.tf32 乘数 A/B 的片段](../../all/7.8/images/mma/table-9.7.13.3.1-tf32-AB.png)
+![.tf32 乘数 A/B 的片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-tf32-AB.png)
 
 累加器（C 或 D）：
 
-![.tf32 累加器 C/D 的片段](../../all/7.8/images/mma/table-9.7.13.3.1-tf32-CD.png)
+![.tf32 累加器 C/D 的片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-tf32-CD.png)
 
 **双精度浮点片段**
 
 乘数（A 或 B）：
 
-![.f64 乘数 A/B 的片段](../../all/7.8/images/mma/table-9.7.13.3.1-f64-AB.png)
+![.f64 乘数 A/B 的片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-f64-AB.png)
 
 累加器（C 或 D）：
 
-![.f64 累加器 C/D 的片段](../../all/7.8/images/mma/table-9.7.13.3.1-f64-CD.png)
+![.f64 累加器 C/D 的片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-f64-CD.png)
 
 **子字节整型和单比特片段**
 
 乘数（A 或 B）：
 
-![子字节/单比特乘数 A/B 的片段](../../all/7.8/images/mma/table-9.7.13.3.1-subbyte-AB.png)
+![子字节/单比特乘数 A/B 的片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-subbyte-AB.png)
 
 累加器（C 或 D）：
 
-![子字节/单比特累加器 C/D 的片段](../../all/7.8/images/mma/table-9.7.13.3.1-subbyte-CD.png)
+![子字节/单比特累加器 C/D 的片段](../../all_in_one/7.8/images/mma/table-9.7.13.3.1-subbyte-CD.png)
 
 **操作片段内容**
 
@@ -4207,7 +4207,7 @@ wmma.load.a.sync.aligned.row.m16n16k16.f16 {x0,...,x7}, [p], s;
 
 stride 的默认值是矩阵主维度的大小。例如，对于 `MxK` 矩阵，行主序时 stride 为 `K`，列主序时为 `M`。各支持形状的默认 stride 如下表所示：
 
-![各矩阵形状的默认 stride](../../all/7.8/images/mma/table-9.7.13.3.2-stride.png)
+![各矩阵形状的默认 stride](../../all_in_one/7.8/images/mma/table-9.7.13.3.2-stride.png)
 
 #### 9.7.13.3.3. Warp-level Matrix Load Instruction: wmma.load
 
@@ -4643,7 +4643,7 @@ wmma.mma.sync.aligned.m16n16k8.row.col.f32.tf32.tf32.f32
 
 这 4 次 MMA 运算各自涉及一组矩阵，其元素需要分布到 warp 的各线程中。各次 MMA 运算与参与线程的对应关系如下表所示：
 
-![m8n8k4 .f16 的 MMA 运算与参与线程](../../all/7.8/images/mma/table-9.7.13.4.1-computation.png)
+![m8n8k4 .f16 的 MMA 运算与参与线程](../../all_in_one/7.8/images/mma/table-9.7.13.4.1-computation.png)
 
 对于上表中的每一次 MMA 运算，参与线程各自持有执行 mma 所需的矩阵片段。
 
@@ -4653,11 +4653,11 @@ wmma.mma.sync.aligned.m16n16k8.row.col.f32.tf32.tf32.f32
 
 A 的片段组成如下表所示：
 
-![m8n8k4 .f16 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.1-A.png)
+![m8n8k4 .f16 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.1-A.png)
 
 行主序下，各线程持有的片段布局如下图所示：
 
-![m8n8k4 .f16 的 A 矩阵片段布局（行主序）](../../all/7.8/images/mma/fig-9.7.13.4.1-A-row-f16.png)
+![m8n8k4 .f16 的 A 矩阵片段布局（行主序）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.1-A-row-f16.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4670,7 +4670,7 @@ col = i for ai where i = {0,..,3}
 
 列主序下，各线程持有的片段布局如下图所示：
 
-![m8n8k4 .f16 的 A 矩阵片段布局（列主序）](../../all/7.8/images/mma/fig-9.7.13.4.1-A-col-f16.png)
+![m8n8k4 .f16 的 A 矩阵片段布局（列主序）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.1-A-col-f16.png)
 
 ```
 row = i % 4 for ai where i = {0,..,3} if %laneid < 16
@@ -4683,11 +4683,11 @@ col = %laneid % 4
 
 B 的片段组成如下表所示：
 
-![m8n8k4 .f16 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.1-B.png)
+![m8n8k4 .f16 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.1-B.png)
 
 行主序下，各线程持有的片段布局如下图所示：
 
-![m8n8k4 .f16 的 B 矩阵片段布局（行主序）](../../all/7.8/images/mma/fig-9.7.13.4.1-B-row-f16.png)
+![m8n8k4 .f16 的 B 矩阵片段布局（行主序）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.1-B-row-f16.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4700,7 +4700,7 @@ col = i for bi where i = {0,..,3} if %laneid < 16
 
 列主序下，各线程持有的片段布局如下图所示：
 
-![m8n8k4 .f16 的 B 矩阵片段布局（列主序）](../../all/7.8/images/mma/fig-9.7.13.4.1-B-col-f16.png)
+![m8n8k4 .f16 的 B 矩阵片段布局（列主序）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.1-B-col-f16.png)
 
 ```
 row = i for bi where i = {0,..,3}
@@ -4713,11 +4713,11 @@ col = %laneid % 4 if %laneid < 16
 
 C（或 D）的片段组成如下表所示：
 
-![m8n8k4 .f16 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.1-C.png)
+![m8n8k4 .f16 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.1-C.png)
 
 `.ctype` 为 `.f16` 时，各线程持有的片段布局如下图所示：
 
-![m8n8k4 .f16 的 C 矩阵片段布局（.f16）](../../all/7.8/images/mma/fig-9.7.13.4.1-C-f16.png)
+![m8n8k4 .f16 的 C 矩阵片段布局（.f16）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.1-C-f16.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4730,9 +4730,9 @@ col = i for ci where i = {0,..,7}
 
 `.ctype` 为 `.f32` 时，累加器片段共 8 个元素。下图分别给出 MMA computation 1–2 和 3–4 中的分布：
 
-![m8n8k4 .f16 的 C 矩阵片段布局（.f32，part 1）](../../all/7.8/images/mma/fig-9.7.13.4.1-C-f32-1.png)
+![m8n8k4 .f16 的 C 矩阵片段布局（.f32，part 1）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.1-C-f32-1.png)
 
-![m8n8k4 .f16 的 C 矩阵片段布局（.f32，part 2）](../../all/7.8/images/mma/fig-9.7.13.4.1-C-f32-2.png)
+![m8n8k4 .f16 的 C 矩阵片段布局（.f32，part 2）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.1-C-f32-2.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4755,11 +4755,11 @@ col = (i & 0b100) + (%laneid & 0b10) + (i & 0b1) for ci where i = {0,..,7}
 
 A 的片段组成如下表所示：
 
-![m8n8k4 .f64 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.2-A.png)
+![m8n8k4 .f64 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.2-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k4 .f64 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.2-A-f64.png)
+![m8n8k4 .f64 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.2-A-f64.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4773,11 +4773,11 @@ col = %laneid % 4
 
 B 的片段组成如下表所示：
 
-![m8n8k4 .f64 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.2-B.png)
+![m8n8k4 .f64 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.2-B.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k4 .f64 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.2-B-f64.png)
+![m8n8k4 .f64 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.2-B-f64.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4791,13 +4791,13 @@ col = %laneid >> 2
 
 C（或 D）的片段组成如下表所示：
 
-![m8n8k4 .f64 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.2-C.png)
+![m8n8k4 .f64 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.2-C.png)
 
 PS: 原表 C/D 一行把 data-type 写作 `.s32`，但 Fragment 列描述的是两个 `.f64` 寄存器，按上下文应为 `.f64`。
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k4 .f64 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.2-C-f64.png)
+![m8n8k4 .f64 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.2-C-f64.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4820,11 +4820,11 @@ col = (threadID_in_group * 2) + (i & 0x1) for ci where i = {0, 1}
 
 A 的片段组成如下表所示：
 
-![m8n8k16 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.3-A.png)
+![m8n8k16 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.3-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k16 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.3-A-i8.png)
+![m8n8k16 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.3-A-i8.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4841,11 +4841,11 @@ col = (threadID_in_group * 4) + i for ai where i = {0,..,3}
 
 B 的片段组成如下表所示：
 
-![m8n8k16 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.3-B.png)
+![m8n8k16 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.3-B.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k16 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.3-B-i8.png)
+![m8n8k16 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.3-B-i8.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4862,11 +4862,11 @@ col = groupID
 
 C（或 D）的片段组成如下表所示：
 
-![m8n8k16 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.3-C.png)
+![m8n8k16 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.3-C.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k16 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.3-C-i8.png)
+![m8n8k16 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.3-C-i8.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4889,11 +4889,11 @@ col = (threadID_in_group * 2) + i for ci where i = {0, 1}
 
 A 的片段组成如下表所示：
 
-![m8n8k32 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.4-A.png)
+![m8n8k32 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.4-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k32 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.4-A-i4.png)
+![m8n8k32 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.4-A-i4.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4910,11 +4910,11 @@ col = (threadID_in_group * 8) + i for ai where i = {0,..,7}
 
 B 的片段组成如下表所示：
 
-![m8n8k32 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.4-B.png)
+![m8n8k32 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.4-B.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k32 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.4-B-i4.png)
+![m8n8k32 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.4-B-i4.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4931,11 +4931,11 @@ col = groupID
 
 C（或 D）的片段组成如下表所示：
 
-![m8n8k32 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.4-C.png)
+![m8n8k32 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.4-C.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k32 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.4-C-i4.png)
+![m8n8k32 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.4-C-i4.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4957,11 +4957,11 @@ col = (threadID_in_group * 2) + i for ci where i = {0, 1}
 
 A 的片段组成如下表所示：
 
-![m8n8k128 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.5-A.png)
+![m8n8k128 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.5-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k128 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.5-A.png)
+![m8n8k128 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.5-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4978,11 +4978,11 @@ col = (threadID_in_group * 32) + i for ai where i = {0,..,31}
 
 B 的片段组成如下表所示：
 
-![m8n8k128 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.5-B.png)
+![m8n8k128 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.5-B.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k128 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.5-B.png)
+![m8n8k128 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.5-B.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -4999,11 +4999,11 @@ col = groupID
 
 C（或 D）的片段组成如下表所示：
 
-![m8n8k128 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.5-C.png)
+![m8n8k128 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.5-C.png)
 
 各线程持有的片段布局如下图所示：
 
-![m8n8k128 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.5-C.png)
+![m8n8k128 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.5-C.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5026,11 +5026,11 @@ col = (threadID_in_group * 2) + i for ci where i = {0, 1}
 
 `.tf32` 类型下，A 的片段组成如下表所示：
 
-![m16n8k4 .tf32 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.6-A-tf32.png)
+![m16n8k4 .tf32 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.6-A-tf32.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k4 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.6-A.png)
+![m16n8k4 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.6-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5046,7 +5046,7 @@ col = threadID_in_group
 
 `.f64` 类型下，A 的片段组成如下表所示：
 
-![m16n8k4 .f64 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.6-A-f64.png)
+![m16n8k4 .f64 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.6-A-f64.png)
 
 PS: `.tf32` 与 `.f64` 的 A 片段槽位布局相同，因此共用同一张布局图；只是每个槽位中存放的元素类型和寄存器宽度不同。
 
@@ -5056,11 +5056,11 @@ PS: `.tf32` 与 `.f64` 的 A 片段槽位布局相同，因此共用同一张布
 
 `.tf32` 类型下，B 的片段组成如下表所示：
 
-![m16n8k4 .tf32 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.6-B-tf32.png)
+![m16n8k4 .tf32 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.6-B-tf32.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k4 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.6-B.png)
+![m16n8k4 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.6-B.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5075,7 +5075,7 @@ col = groupID
 
 `.f64` 类型下，B 的片段组成如下表所示：
 
-![m16n8k4 .f64 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.6-B-f64.png)
+![m16n8k4 .f64 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.6-B-f64.png)
 
 PS: `.tf32` 与 `.f64` 的 B 片段槽位布局相同，因此共用同一张布局图。
 
@@ -5085,11 +5085,11 @@ PS: `.tf32` 与 `.f64` 的 B 片段槽位布局相同，因此共用同一张布
 
 `.tf32` 类型下，C（或 D）的片段组成如下表所示：
 
-![m16n8k4 .tf32 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.6-C-tf32.png)
+![m16n8k4 .tf32 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.6-C-tf32.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k4 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.6-C.png)
+![m16n8k4 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.6-C.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5105,7 +5105,7 @@ col = (threadID_in_group * 2) + (i & 0x1) for ci where i = {0,..,3}
 
 `.f64` 类型下，C（或 D）的片段组成如下表所示：
 
-![m16n8k4 .f64 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.6-C-f64.png)
+![m16n8k4 .f64 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.6-C-f64.png)
 
 PS: `.tf32` 与 `.f64` 的 C/D 片段槽位布局相同，因此共用同一张布局图。
 
@@ -5121,11 +5121,11 @@ PS: `.tf32` 与 `.f64` 的 C/D 片段槽位布局相同，因此共用同一张�
 
 `.f16` 与 `.bf16` 类型下，A 的片段组成如下表所示：
 
-![m16n8k8 .f16/.bf16 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.7-A-f16.png)
+![m16n8k8 .f16/.bf16 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.7-A-f16.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k8 .f16/.bf16 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.7-A-f16.png)
+![m16n8k8 .f16/.bf16 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.7-A-f16.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5141,11 +5141,11 @@ col = threadID_in_group * 2 + (i & 0x1) for ai where i = {0,..,3}
 
 `.tf32` 类型下，A 的片段组成如下表所示：
 
-![m16n8k8 .tf32 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.7-A-tf32.png)
+![m16n8k8 .tf32 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.7-A-tf32.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k8 .tf32 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.7-A-tf32.png)
+![m16n8k8 .tf32 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.7-A-tf32.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5162,7 +5162,7 @@ col = threadID_in_group for a0 and a1
 
 `.f64` 类型下，A 的片段组成如下表所示：
 
-![m16n8k8 .f64 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.7-A-f64.png)
+![m16n8k8 .f64 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.7-A-f64.png)
 
 PS: `.f64` 与 `.tf32` 的 A 片段槽位布局相同，因此共用同一张布局图。
 
@@ -5172,11 +5172,11 @@ PS: `.f64` 与 `.tf32` 的 A 片段槽位布局相同，因此共用同一张布
 
 `.f16` 与 `.bf16` 类型下，B 的片段组成如下表所示：
 
-![m16n8k8 .f16/.bf16 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.7-B-f16.png)
+![m16n8k8 .f16/.bf16 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.7-B-f16.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k8 .f16/.bf16 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.7-B-f16.png)
+![m16n8k8 .f16/.bf16 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.7-B-f16.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5191,11 +5191,11 @@ col = groupID
 
 `.tf32` 类型下，B 的片段组成如下表所示：
 
-![m16n8k8 .tf32 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.7-B-tf32.png)
+![m16n8k8 .tf32 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.7-B-tf32.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k8 .tf32 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.7-B-tf32.png)
+![m16n8k8 .tf32 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.7-B-tf32.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5211,7 +5211,7 @@ col = groupID
 
 `.f64` 类型下，B 的片段组成如下表所示：
 
-![m16n8k8 .f64 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.7-B-f64.png)
+![m16n8k8 .f64 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.7-B-f64.png)
 
 PS: `.f64` 与 `.tf32` 的 B 片段槽位布局相同，因此共用同一张布局图。
 
@@ -5221,11 +5221,11 @@ PS: `.f64` 与 `.tf32` 的 B 片段槽位布局相同，因此共用同一张布
 
 `.f16`、`.bf16` 和 `.tf32` 类型下，C（或 D）的片段组成如下表所示：
 
-![m16n8k8 .f16/.bf16/.tf32 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.7-C-f16.png)
+![m16n8k8 .f16/.bf16/.tf32 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.7-C-f16.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k8 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.7-C.png)
+![m16n8k8 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.7-C.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5241,7 +5241,7 @@ col = (threadID_in_group * 2) + (i & 0x1) for ci where i = {0,..,3}
 
 `.f64` 类型下，C（或 D）的片段组成如下表所示：
 
-![m16n8k8 .f64 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.7-C-f64.png)
+![m16n8k8 .f64 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.7-C-f64.png)
 
 PS: `.f64` 与上一节的 C/D 片段槽位布局相同，因此共用同一张布局图；行、列坐标也按上面的公式计算。
 
@@ -5255,11 +5255,11 @@ PS: `.f64` 与上一节的 C/D 片段槽位布局相同，因此共用同一张�
 
 `.f16` 与 `.bf16` 类型下，A 的片段由 4 个 `.f16x2` 寄存器组成，每个寄存器包含矩阵 A 的 2 个 `.f16`/`.bf16` 元素，共 8 个元素 a0～a7。
 
-![mma.m16n8k16 的 A 片段（.f16/.bf16）](../../all/7.8/images/mma/table-9.7.13.4.8-A-f16.png)
+![mma.m16n8k16 的 A 片段（.f16/.bf16）](../../all_in_one/7.8/images/mma/table-9.7.13.4.8-A-f16.png)
 
 各线程持有的片段布局如下图所示：
 
-![mma.m16n8k16 的 A 矩阵片段布局（.f16/.bf16）](../../all/7.8/images/mma/fig-9.7.13.4.8-A-f16.png)
+![mma.m16n8k16 的 A 矩阵片段布局（.f16/.bf16）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.8-A-f16.png)
 
 图中 `T0`～`T31` 表示 warp 内的 lane，花括号中的 `a0`～`a7` 表示该 lane 持有的片段元素；表头的 `R\C` 中，R 表示行、C 表示列。由于 `.f16x2` 一次打包两个 half，`a0` 和 `a1` 实际存放在同一个 32-bit 寄存器的低 16 位和高 16 位中。
 
@@ -5280,11 +5280,11 @@ col = (threadID_in_group * 2) + (i & 0x1)          for ai where i < 4
 
 `.f64` 类型下，A 的片段由 8 个 `.f64` 寄存器组成，每个寄存器存放 1 个 `.f64` 元素，共 8 个元素 a0～a7。
 
-![mma.m16n8k16 的 A 片段（.f64）](../../all/7.8/images/mma/table-9.7.13.4.8-A-f64.png)
+![mma.m16n8k16 的 A 片段（.f64）](../../all_in_one/7.8/images/mma/table-9.7.13.4.8-A-f64.png)
 
 各线程持有的片段布局如下图所示：
 
-![mma.m16n8k16 的 A 矩阵片段布局（.f64）](../../all/7.8/images/mma/fig-9.7.13.4.8-A-f64.png)
+![mma.m16n8k16 的 A 矩阵片段布局（.f64）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.8-A-f64.png)
 
 片段元素的行、列坐标可以按下面的公式计算：
 
@@ -5307,11 +5307,11 @@ PS: 原文 `.f64` 的 `col` 公式在 `otherwise` 分支少了一个右括号，
 
 `.f16` 与 `.bf16` 类型下，B 的片段由 2 个 `.f16x2` 寄存器组成，每个寄存器包含矩阵 B 的 2 个 `.f16`/`.bf16` 元素，共 4 个元素 b0～b3。
 
-![mma.m16n8k16 的 B 片段（.f16/.bf16）](../../all/7.8/images/mma/table-9.7.13.4.8-B-f16.png)
+![mma.m16n8k16 的 B 片段（.f16/.bf16）](../../all_in_one/7.8/images/mma/table-9.7.13.4.8-B-f16.png)
 
 各线程持有的片段布局如下图所示：
 
-![mma.m16n8k16 的 B 矩阵片段布局（.f16/.bf16）](../../all/7.8/images/mma/fig-9.7.13.4.8-B-f16.png)
+![mma.m16n8k16 的 B 矩阵片段布局（.f16/.bf16）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.8-B-f16.png)
 
 片段元素的行、列坐标可以按下面的公式计算：
 
@@ -5329,13 +5329,13 @@ b0/b1 分别位于第 `2t`、`2t+1` 行，b2/b3 分别位于第 `2t+8`、`2t+9` 
 
 `.f64` 类型下，B 的片段由 4 个 `.f64` 寄存器组成，每个寄存器存放 1 个 `.f64` 元素，共 4 个元素 b0～b3。
 
-![mma.m16n8k16 的 B 片段（.f64）](../../all/7.8/images/mma/table-9.7.13.4.8-B-f64.png)
+![mma.m16n8k16 的 B 片段（.f64）](../../all_in_one/7.8/images/mma/table-9.7.13.4.8-B-f64.png)
 
 PS: 原表 B 的 `.f64` 一行表头写作 `.atype`，按上下文应为 `.btype`。
 
 各线程持有的片段布局如下图所示：
 
-![mma.m16n8k16 的 B 矩阵片段布局（.f64）](../../all/7.8/images/mma/fig-9.7.13.4.8-B-f64.png)
+![mma.m16n8k16 的 B 矩阵片段布局（.f64）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.8-B-f64.png)
 
 片段元素的行、列坐标可以按下面的公式计算：
 
@@ -5358,13 +5358,13 @@ b0～b3 的列号均为 `groupID`，行号依次为 `t`、`t+4`、`t+8`、`t+12`
 
 `.f16` 类型下，C（或 D）的片段由 2 个 `.f16x2` 寄存器组成，每个寄存器包含 2 个 `.f16` 元素，共 4 个元素 c0～c3。
 
-![mma.m16n8k16 的 C/D 片段（.f16/.f32/.f64）](../../all/7.8/images/mma/table-9.7.13.4.8-C.png)
+![mma.m16n8k16 的 C/D 片段（.f16/.f32/.f64）](../../all_in_one/7.8/images/mma/table-9.7.13.4.8-C.png)
 
 PS: 原表 `.f64` 一行写作 “four `.64` registers”，这里理解为 4 个 64-bit（`.f64`）寄存器。
 
 各线程持有的片段布局如下图所示：
 
-![mma.m16n8k16 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.8-C-f16.png)
+![mma.m16n8k16 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.8-C-f16.png)
 
 片段元素的行、列坐标可以按下面的公式计算：
 
@@ -5391,11 +5391,11 @@ c0/c1 位于第 `groupID` 行，c2/c3 位于第 `groupID + 8` 行；列号分别
 
 A 的片段组成如下表所示：
 
-![m16n8k16 整型的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.9-A.png)
+![m16n8k16 整型的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.9-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k16 整型的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.9-A-i8.png)
+![m16n8k16 整型的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.9-A-i8.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5413,11 +5413,11 @@ col = (threadID_in_group * 4) + (i & 0x3) for ai where i = {0,..,7}
 
 B 的片段组成如下表所示：
 
-![m16n8k16 整型的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.9-B.png)
+![m16n8k16 整型的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.9-B.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k16 整型的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.9-B-i8.png)
+![m16n8k16 整型的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.9-B-i8.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5434,11 +5434,11 @@ col = groupID
 
 C（或 D）的片段组成如下表所示：
 
-![m16n8k16 整型的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.9-C.png)
+![m16n8k16 整型的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.9-C.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k16 整型的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.9-C-i8.png)
+![m16n8k16 整型的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.9-C-i8.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5462,11 +5462,11 @@ col = (threadID_in_group * 2) + (i & 0x1) for ci where i = {0,..,3}
 
 `.s4` 或 `.u4` 类型下，A 的片段组成如下表所示：
 
-![m16n8k32 .s4/.u4 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.10-A-i4.png)
+![m16n8k32 .s4/.u4 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.10-A-i4.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k32 .s4/.u4 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.10-A-i4.png)
+![m16n8k32 .s4/.u4 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.10-A-i4.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5482,11 +5482,11 @@ col = (threadID_in_group * 8) + (i & 0x7) for ai where i = {0,..,15}
 
 `.s8` 或 `.u8` 类型下，A 的片段组成如下表所示：
 
-![m16n8k32 .s8/.u8 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.10-A-i8.png)
+![m16n8k32 .s8/.u8 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.10-A-i8.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k32 .s8/.u8 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.10-A-i8.png)
+![m16n8k32 .s8/.u8 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.10-A-i8.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5505,11 +5505,11 @@ col = (threadID_in_group * 4) + (i & 0x3) for ai where i < 8
 
 `.s4` 或 `.u4` 类型下，B 的片段组成如下表所示：
 
-![m16n8k32 .s4/.u4 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.10-B-i4.png)
+![m16n8k32 .s4/.u4 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.10-B-i4.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k32 .s4/.u4 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.10-B-i4.png)
+![m16n8k32 .s4/.u4 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.10-B-i4.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5524,13 +5524,13 @@ col = groupID
 
 `.s8` 或 `.u8` 类型下，B 的片段组成如下表所示：
 
-![m16n8k32 .s8/.u8 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.10-B-i8.png)
+![m16n8k32 .s8/.u8 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.10-B-i8.png)
 
 各线程持有的片段布局分两张图给出：
 
-![m16n8k32 .s8/.u8 的 B 矩阵片段布局（part 1）](../../all/7.8/images/mma/fig-9.7.13.4.10-B-i8-1.png)
+![m16n8k32 .s8/.u8 的 B 矩阵片段布局（part 1）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.10-B-i8-1.png)
 
-![m16n8k32 .s8/.u8 的 B 矩阵片段布局（part 2）](../../all/7.8/images/mma/fig-9.7.13.4.10-B-i8-2.png)
+![m16n8k32 .s8/.u8 的 B 矩阵片段布局（part 2）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.10-B-i8-2.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5548,11 +5548,11 @@ col = groupID
 
 C（或 D）的片段组成如下表所示：
 
-![m16n8k32 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.10-C.png)
+![m16n8k32 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.10-C.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k32 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.10-C.png)
+![m16n8k32 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.10-C.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5576,11 +5576,11 @@ col = (threadID_in_group * 2) + (i & 0x1) for ci where i = {0,..,3}
 
 A 的片段组成如下表所示：
 
-![m16n8k64 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.11-A.png)
+![m16n8k64 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.11-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k64 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.11-A.png)
+![m16n8k64 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.11-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5599,13 +5599,13 @@ col = (threadID_in_group * 8) + (i & 0x7) for ai where i < 16
 
 B 的片段组成如下表所示：
 
-![m16n8k64 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.11-B.png)
+![m16n8k64 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.11-B.png)
 
 各线程持有的片段布局分两张图给出：
 
-![m16n8k64 的 B 矩阵片段布局（part 1）](../../all/7.8/images/mma/fig-9.7.13.4.11-B-1.png)
+![m16n8k64 的 B 矩阵片段布局（part 1）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.11-B-1.png)
 
-![m16n8k64 的 B 矩阵片段布局（part 2）](../../all/7.8/images/mma/fig-9.7.13.4.11-B-2.png)
+![m16n8k64 的 B 矩阵片段布局（part 2）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.11-B-2.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5623,11 +5623,11 @@ col = groupID
 
 C（或 D）的片段组成如下表所示：
 
-![m16n8k64 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.11-C.png)
+![m16n8k64 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.11-C.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k64 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.11-C.png)
+![m16n8k64 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.11-C.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5651,11 +5651,11 @@ col = (threadID_in_group * 2) + (i & 0x1) for ci where i = {0,..,3}
 
 A 的片段组成如下表所示：
 
-![m16n8k128 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.12-A.png)
+![m16n8k128 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.12-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k128 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.12-A.png)
+![m16n8k128 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.12-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5673,11 +5673,11 @@ col = (threadID_in_group * 32) + (i & 0x1F) for ai where i = {0, ...,63}
 
 B 的片段组成如下表所示：
 
-![m16n8k128 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.12-B.png)
+![m16n8k128 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.12-B.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k128 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.12-B.png)
+![m16n8k128 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.12-B.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5694,11 +5694,11 @@ col = groupID
 
 C（或 D）的片段组成如下表所示：
 
-![m16n8k128 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.12-C.png)
+![m16n8k128 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.12-C.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k128 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.12-C.png)
+![m16n8k128 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.12-C.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5722,11 +5722,11 @@ col = (threadID_in_group * 2) + (i & 0x1) for ci where i = {0, 1, 2, 3}
 
 A 的片段组成如下表所示：
 
-![m16n8k256 的 A 片段](../../all/7.8/images/mma/table-9.7.13.4.13-A.png)
+![m16n8k256 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.13-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k256 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.13-A.png)
+![m16n8k256 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.13-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5745,13 +5745,13 @@ col = (threadID_in_group * 32) + i for ai where i < 64
 
 B 的片段组成如下表所示：
 
-![m16n8k256 的 B 片段](../../all/7.8/images/mma/table-9.7.13.4.13-B.png)
+![m16n8k256 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.13-B.png)
 
 各线程持有的片段布局分两张图给出：
 
-![m16n8k256 的 B 矩阵片段布局（part 1）](../../all/7.8/images/mma/fig-9.7.13.4.13-B-1.png)
+![m16n8k256 的 B 矩阵片段布局（part 1）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.13-B-1.png)
 
-![m16n8k256 的 B 矩阵片段布局（part 2）](../../all/7.8/images/mma/fig-9.7.13.4.13-B-2.png)
+![m16n8k256 的 B 矩阵片段布局（part 2）](../../all_in_one/7.8/images/mma/fig-9.7.13.4.13-B-2.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5769,11 +5769,11 @@ col = groupID
 
 C（或 D）的片段组成如下表所示：
 
-![m16n8k256 的 C/D 片段](../../all/7.8/images/mma/table-9.7.13.4.13-C.png)
+![m16n8k256 的 C/D 片段](../../all_in_one/7.8/images/mma/table-9.7.13.4.13-C.png)
 
 各线程持有的片段布局如下图所示：
 
-![m16n8k256 的 C 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.4.13-C.png)
+![m16n8k256 的 C 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.4.13-C.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -5959,13 +5959,13 @@ ldmatrix.sync.aligned.shape.num{.trans}{.ss}.type r, [p];
 9. `p` 支持的寻址方式见“Addresses as Operands”一节；
 10. 相邻的行在内存中不必连续。每个矩阵所需的 8 个地址由 8 个线程提供，具体取决于 `.num`，如下表所示。每个地址对应矩阵一行的起始位置：`addr0`～`addr7` 对应第一个矩阵的各行，`addr8`～`addr15` 对应第二个矩阵的各行，依此类推：
 
-![ldmatrix 的地址分配](../../all/7.8/images/mma/table-9.7.13.4.15-ldmatrix-addr.png)
+![ldmatrix 的地址分配](../../all_in_one/7.8/images/mma/table-9.7.13.4.15-ldmatrix-addr.png)
 
 11. 注意：目标架构为 `sm_75` 及以下时，所有线程都必须提供有效地址，否则行为未定义。对于 `.num = .x1` 和 `.num = .x2`，可以把低编号线程中的地址复制到高编号线程，以满足这一要求；
 12. 读取 8x8 矩阵时，4 个连续线程组成的一组会加载 16 字节，因此矩阵地址必须按相应大小自然对齐；
 13. warp 中的每个线程加载一行的片段：线程 0 的寄存器 `r` 得到该行的第一个片段，依此类推。4 个线程组成的一组负责加载矩阵的一整行，如下表所示：
 
-![ldmatrix 返回的片段](../../all/7.8/images/mma/fig-9.7.13.4.15-ldmatrix.png)
+![ldmatrix 返回的片段](../../all_in_one/7.8/images/mma/fig-9.7.13.4.15-ldmatrix.png)
 
 14. 当 `.num = .x2` 时，第二个矩阵的元素按上表的布局加载到每个线程的下一个目标寄存器；当 `.num = .x4` 时，第三、第四个矩阵的元素依次加载到后续目标寄存器；
 15. 可选修饰符 `.trans` 表示矩阵按列主序加载；
@@ -6024,12 +6024,12 @@ stmatrix.sync.aligned.shape.num{.trans}{.ss}.type [p], r;
 9. `p` 支持的寻址方式见“Addresses as Operands”一节；
 10. 相邻的行在内存中不必连续。每个矩阵所需的 8 个地址由 8 个线程提供，具体取决于 `.num`，如下表所示。每个地址对应矩阵一行的起始位置：`addr0`～`addr7` 对应第一个矩阵的各行，`addr8`～`addr15` 对应第二个矩阵的各行，依此类推：
 
-![stmatrix 的地址分配](../../all/7.8/images/mma/table-9.7.13.4.16-stmatrix-addr.png)
+![stmatrix 的地址分配](../../all_in_one/7.8/images/mma/table-9.7.13.4.16-stmatrix-addr.png)
 
 11. 存储 8x8 矩阵时，4 个连续线程组成的一组会存储 16 字节，因此矩阵地址必须按相应大小自然对齐；
 12. warp 中的每个线程存储一行的片段：线程 0 从寄存器 `r` 存储该行的第一个片段，依此类推。4 个线程组成的一组负责存储矩阵的一整行，如下表所示：
 
-![stmatrix 写入的片段](../../all/7.8/images/mma/fig-9.7.13.4.16-stmatrix.png)
+![stmatrix 写入的片段](../../all_in_one/7.8/images/mma/fig-9.7.13.4.16-stmatrix.png)
 
 13. 当 `.num = .x2` 时，第二个矩阵的元素按上表的布局从每个线程的下一个源寄存器存储；当 `.num = .x4` 时，第三、第四个矩阵的元素从后续源寄存器存储；
 14. 可选修饰符 `.trans` 表示矩阵按列主序存储；
@@ -6082,11 +6082,11 @@ movmatrix.sync.aligned.shape.trans.type d, a;
 6. `.trans` 是必需修饰符，表示 `d` 中的结果矩阵是 `a` 中输入矩阵的转置；
 7. warp 中的每个线程持有输入矩阵一行的片段：线程 0 的寄存器 `a` 保存该行的第一个片段，依此类推。4 个线程组成的一组持有一整行，如下表所示：
 
-![movmatrix 源寄存器中的片段](../../all/7.8/images/mma/fig-9.7.13.4.17-movmatrix-src.png)
+![movmatrix 源寄存器中的片段](../../all_in_one/7.8/images/mma/fig-9.7.13.4.17-movmatrix-src.png)
 
 8. warp 中的每个线程持有结果矩阵一列的片段：线程 0 的寄存器 `d` 保存该列的第一个片段，依此类推。4 个线程组成的一组持有一整列，如下表所示：
 
-![movmatrix 目标寄存器中的片段](../../all/7.8/images/mma/fig-9.7.13.4.17-movmatrix-dst.png)
+![movmatrix 目标寄存器中的片段](../../all_in_one/7.8/images/mma/fig-9.7.13.4.17-movmatrix-dst.png)
 
 注意事项：
 
@@ -6112,7 +6112,7 @@ movmatrix.sync.aligned.m8n8.trans.b16 d, a;
 
 下图给出了一个 `16x16` 矩阵 A 以稀疏格式表示的例子，以及用于指示 4 个连续线程中哪个线程保存 metadata 的 sparsity selector：
 
-![16x16 稀疏矩阵 A 及其 sparsity selector](../../all/7.8/images/mma/fig-9.7.13.5.1-storage.png)
+![16x16 稀疏矩阵 A 及其 sparsity selector](../../all_in_one/7.8/images/mma/fig-9.7.13.5.1-storage.png)
 
 不同矩阵形状和数据类型的粒度如下。
 
@@ -6120,7 +6120,7 @@ movmatrix.sync.aligned.m8n8.trans.b16 d, a;
 
 对于 `.m16n8k16` 和 `.m16n8k32` 的 `mma.sp` 运算，矩阵 A 按 2:4 粒度结构化稀疏。也就是说，A 的每一行中每 4 个相邻元素组成的块有 2 个零和 2 个非零元素。只有这 2 个非零元素会保存在表示 A 的操作数中，它们在 4 宽块中的位置由 metadata 操作数中的两个 2-bit 索引指示。
 
-![f16/bf16 稀疏矩阵的 metadata 示例](../../all/7.8/images/mma/fig-9.7.13.5.1-metadata-f16.png)
+![f16/bf16 稀疏矩阵的 metadata 示例](../../all_in_one/7.8/images/mma/fig-9.7.13.5.1-metadata-f16.png)
 
 sparsity selector 指示哪些线程提供 metadata：
 
@@ -6131,7 +6131,7 @@ sparsity selector 指示哪些线程提供 metadata：
 
 当矩阵 A 的元素为 `.tf32` 时，A 按 1:2 粒度结构化稀疏。也就是说，A 的每一行中每 2 个相邻元素组成的块有 1 个零和 1 个非零元素。只有非零元素会保存在表示 A 的操作数中，它们在 2 宽块中的位置由 metadata 中的 4-bit 索引指示。`0b1110` 和 `0b0100` 是仅有的两个有意义的索引值，其他值会导致未定义行为。
 
-![tf32 稀疏矩阵的 metadata 示例](../../all/7.8/images/mma/fig-9.7.13.5.1-metadata-tf32.png)
+![tf32 稀疏矩阵的 metadata 示例](../../all_in_one/7.8/images/mma/fig-9.7.13.5.1-metadata-tf32.png)
 
 sparsity selector 指示哪些线程提供 metadata：
 
@@ -6142,11 +6142,11 @@ sparsity selector 指示哪些线程提供 metadata：
 
 当矩阵 A、B 的元素为 `.u8`/`.s8` 时，A 按 2:4 粒度结构化稀疏。也就是说，A 的每一行中每 4 个相邻元素组成的块有 2 个零和 2 个非零元素。只有这 2 个非零元素会保存在稀疏矩阵中，它们在 4 宽块中的位置由 metadata 中的两个 2-bit 索引指示。
 
-![u8/s8 稀疏矩阵的 metadata 示例](../../all/7.8/images/mma/fig-9.7.13.5.1-metadata-u8s8.png)
+![u8/s8 稀疏矩阵的 metadata 示例](../../all_in_one/7.8/images/mma/fig-9.7.13.5.1-metadata-u8s8.png)
 
 当矩阵 A、B 的元素为 `.u4`/`.s4` 时，A 按 4:8 粒度成对结构化稀疏。也就是说，A 的每一行中每 8 个相邻元素组成的块有 4 个零和 4 个非零值；并且零和非零值在 8 宽块内以 2 个元素为子块聚集，即每个 2 宽子块必须全为零或全为非零。只有这 4 个非零值会保存在稀疏矩阵中，8 宽块中两个非零 2 宽子块的位置由 metadata 中的两个 2-bit 索引指示。
 
-![u4/s4 稀疏矩阵的 metadata 示例](../../all/7.8/images/mma/fig-9.7.13.5.1-metadata-u4s4.png)
+![u4/s4 稀疏矩阵的 metadata 示例](../../all_in_one/7.8/images/mma/fig-9.7.13.5.1-metadata-u4s4.png)
 
 sparsity selector 指示哪些线程提供 metadata：
 
@@ -6175,11 +6175,11 @@ PS: 原文第二段的形状列表与第一段重复（两段都写成 `m16n8k32
 
 A 的片段组成如下表所示：
 
-![sparse m16n8k16 .f16/.bf16 的 A 片段](../../all/7.8/images/mma/table-9.7.13.5.2.1-A.png)
+![sparse m16n8k16 .f16/.bf16 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.1-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![sparse m16n8k16 .f16/.bf16 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.5.2.1-A.png)
+![sparse m16n8k16 .f16/.bf16 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.1-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -6203,7 +6203,7 @@ lastcol = firstcol + 3
 
 metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每个向量保存矩阵 A 中一个 4 宽块的非零元素索引，如下所示：
 
-![sparse m16n8k16 .f16/.bf16 的 metadata 布局](../../all/7.8/images/mma/fig-9.7.13.5.2.1-metadata.png)
+![sparse m16n8k16 .f16/.bf16 的 metadata 布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.1-metadata.png)
 
 #### 9.7.13.5.2.2. Matrix Fragments for sparse mma.m16n8k32 with .f16 and .bf16 types
 
@@ -6215,11 +6215,11 @@ metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每个向量�
 
 A 的片段组成如下表所示：
 
-![sparse m16n8k32 .f16/.bf16 的 A 片段](../../all/7.8/images/mma/table-9.7.13.5.2.2-A.png)
+![sparse m16n8k32 .f16/.bf16 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.2-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![sparse m16n8k32 .f16/.bf16 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.5.2.2-A.png)
+![sparse m16n8k32 .f16/.bf16 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.2-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -6242,11 +6242,11 @@ lastcol = firstcol + 3
 
 B 的片段组成如下表所示：
 
-![sparse m16n8k32 .f16/.bf16 的 B 片段](../../all/7.8/images/mma/table-9.7.13.5.2.2-B.png)
+![sparse m16n8k32 .f16/.bf16 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.2-B.png)
 
 各线程持有的片段布局如下图所示：
 
-![sparse m16n8k32 .f16/.bf16 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.5.2.2-B.png)
+![sparse m16n8k32 .f16/.bf16 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.2-B.png)
 
 累加器 C、D 的片段与“Matrix Fragments for mma.m16n8k16 with floating point type”一节中 `.f16`/`.bf16` 的布局相同。
 
@@ -6254,7 +6254,7 @@ B 的片段组成如下表所示：
 
 metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每两个 2-bit 向量保存矩阵 A 中一个 4 宽块的两个非零元素索引，如下所示：
 
-![sparse m16n8k32 .f16/.bf16 的 metadata 布局](../../all/7.8/images/mma/fig-9.7.13.5.2.2-metadata.png)
+![sparse m16n8k32 .f16/.bf16 的 metadata 布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.2-metadata.png)
 
 #### 9.7.13.5.2.3. Matrix Fragments for sparse mma.m16n8k16 with .tf32 floating point type
 
@@ -6266,11 +6266,11 @@ metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每两个 2-b
 
 A 的片段组成如下表所示：
 
-![sparse m16n8k16 .tf32 的 A 片段](../../all/7.8/images/mma/table-9.7.13.5.2.3-A.png)
+![sparse m16n8k16 .tf32 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.3-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![sparse m16n8k16 .tf32 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.5.2.3-A.png)
+![sparse m16n8k16 .tf32 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.3-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -6293,11 +6293,11 @@ lastcol = firstcol + 1
 
 B 的片段组成如下表所示：
 
-![sparse m16n8k16 .tf32 的 B 片段](../../all/7.8/images/mma/table-9.7.13.5.2.3-B.png)
+![sparse m16n8k16 .tf32 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.3-B.png)
 
 各线程持有的片段布局如下图所示：
 
-![sparse m16n8k16 .tf32 的 B 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.5.2.3-B.png)
+![sparse m16n8k16 .tf32 的 B 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.3-B.png)
 
 累加器 C、D 的片段与“Matrix Fragments for mma.m16n8k16 with floating point type”一节中的布局相同。
 
@@ -6305,7 +6305,7 @@ B 的片段组成如下表所示：
 
 metadata 是一个 `.b32` 寄存器，包含 8 个 4-bit 向量，每个向量保存矩阵 A 中一个 2 宽块的非零元素索引，如下所示：
 
-![sparse m16n8k16 .tf32 的 metadata 布局](../../all/7.8/images/mma/fig-9.7.13.5.2.3-metadata.png)
+![sparse m16n8k16 .tf32 的 metadata 布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.3-metadata.png)
 
 #### 9.7.13.5.2.4. Matrix Fragments for sparse mma.m16n8k8 with .tf32 floating point type
 
@@ -6317,11 +6317,11 @@ metadata 是一个 `.b32` 寄存器，包含 8 个 4-bit 向量，每个向量�
 
 A 的片段组成如下表所示：
 
-![sparse m16n8k8 .tf32 的 A 片段](../../all/7.8/images/mma/table-9.7.13.5.2.4-A.png)
+![sparse m16n8k8 .tf32 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.4-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![sparse m16n8k8 .tf32 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.5.2.4-A.png)
+![sparse m16n8k8 .tf32 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.4-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -6345,7 +6345,7 @@ lastcol = firstcol + 1
 
 metadata 是一个 `.b32` 寄存器，包含 8 个 4-bit 向量，每个向量保存矩阵 A 中一个 2 宽块的非零元素索引，如下所示：
 
-![sparse m16n8k8 .tf32 的 metadata 布局](../../all/7.8/images/mma/fig-9.7.13.5.2.4-metadata.png)
+![sparse m16n8k8 .tf32 的 metadata 布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.4-metadata.png)
 
 
 #### 9.7.13.5.2.5. Matrix Fragments for sparse mma.m16n8k32 with .u8/.s8 integer type
@@ -6358,11 +6358,11 @@ metadata 是一个 `.b32` 寄存器，包含 8 个 4-bit 向量，每个向量�
 
 A 的片段组成如下表所示：
 
-![sparse m16n8k32 .u8/.s8 的 A 片段](../../all/7.8/images/mma/table-9.7.13.5.2.5-A.png)
+![sparse m16n8k32 .u8/.s8 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.5-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![sparse m16n8k32 .u8/.s8 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.5.2.5-A.png)
+![sparse m16n8k32 .u8/.s8 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.5-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -6386,7 +6386,7 @@ lastcol = firstcol + 7
 
 metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每两个 2-bit 向量保存矩阵 A 中一个 4 宽块的两个非零元素索引，如下所示：
 
-![sparse m16n8k32 .u8/.s8 的 metadata 布局](../../all/7.8/images/mma/fig-9.7.13.5.2.5-metadata.png)
+![sparse m16n8k32 .u8/.s8 的 metadata 布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.5-metadata.png)
 
 #### 9.7.13.5.2.6. Matrix Fragments for sparse mma.m16n8k64 with .u8/.s8 integer type
 
@@ -6398,13 +6398,13 @@ metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每两个 2-b
 
 A 的片段组成如下表所示：
 
-![sparse m16n8k64 .u8/.s8 的 A 片段](../../all/7.8/images/mma/table-9.7.13.5.2.6-A.png)
+![sparse m16n8k64 .u8/.s8 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.6-A.png)
 
 各线程持有的片段布局分两张图给出，分别对应第 0–31 列和第 32–63 列：
 
-![sparse m16n8k64 .u8/.s8 的 A 矩阵片段布局（第 0–31 列）](../../all/7.8/images/mma/fig-9.7.13.5.2.6-A1.png)
+![sparse m16n8k64 .u8/.s8 的 A 矩阵片段布局（第 0–31 列）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.6-A1.png)
 
-![sparse m16n8k64 .u8/.s8 的 A 矩阵片段布局（第 32–63 列）](../../all/7.8/images/mma/fig-9.7.13.5.2.6-A2.png)
+![sparse m16n8k64 .u8/.s8 的 A 矩阵片段布局（第 32–63 列）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.6-A2.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -6427,17 +6427,17 @@ lastcol = firstcol + 7
 
 B 的片段组成如下表所示：
 
-![sparse m16n8k64 .u8/.s8 的 B 片段](../../all/7.8/images/mma/table-9.7.13.5.2.6-B.png)
+![sparse m16n8k64 .u8/.s8 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.6-B.png)
 
 各线程持有的片段布局按行段分四张图给出：
 
-![sparse m16n8k64 .u8/.s8 的 B 矩阵片段布局（第 0–15 行）](../../all/7.8/images/mma/fig-9.7.13.5.2.6-B1.png)
+![sparse m16n8k64 .u8/.s8 的 B 矩阵片段布局（第 0–15 行）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.6-B1.png)
 
-![sparse m16n8k64 .u8/.s8 的 B 矩阵片段布局（第 16–31 行）](../../all/7.8/images/mma/fig-9.7.13.5.2.6-B2.png)
+![sparse m16n8k64 .u8/.s8 的 B 矩阵片段布局（第 16–31 行）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.6-B2.png)
 
-![sparse m16n8k64 .u8/.s8 的 B 矩阵片段布局（第 32–47 行）](../../all/7.8/images/mma/fig-9.7.13.5.2.6-B3.png)
+![sparse m16n8k64 .u8/.s8 的 B 矩阵片段布局（第 32–47 行）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.6-B3.png)
 
-![sparse m16n8k64 .u8/.s8 的 B 矩阵片段布局（第 48–63 行）](../../all/7.8/images/mma/fig-9.7.13.5.2.6-B4.png)
+![sparse m16n8k64 .u8/.s8 的 B 矩阵片段布局（第 48–63 行）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.6-B4.png)
 
 累加器 C、D 的片段与“Matrix Fragments for mma.m16n8k16 with integer type”一节的布局相同。
 
@@ -6445,9 +6445,9 @@ B 的片段组成如下表所示：
 
 metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每两个 2-bit 向量保存矩阵 A 中一个 4 宽块的两个非零元素索引。metadata 布局按列段分两张图给出：
 
-![sparse m16n8k64 .u8/.s8 的 metadata 布局（第 0–31 列）](../../all/7.8/images/mma/fig-9.7.13.5.2.6-metadata1.png)
+![sparse m16n8k64 .u8/.s8 的 metadata 布局（第 0–31 列）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.6-metadata1.png)
 
-![sparse m16n8k64 .u8/.s8 的 metadata 布局（第 32–63 列）](../../all/7.8/images/mma/fig-9.7.13.5.2.6-metadata2.png)
+![sparse m16n8k64 .u8/.s8 的 metadata 布局（第 32–63 列）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.6-metadata2.png)
 
 #### 9.7.13.5.2.7. Matrix Fragments for sparse mma.m16n8k64 with .u4/.s4 integer type
 
@@ -6459,11 +6459,11 @@ metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每两个 2-b
 
 A 的片段组成如下表所示：
 
-![sparse m16n8k64 .u4/.s4 的 A 片段](../../all/7.8/images/mma/table-9.7.13.5.2.7-A.png)
+![sparse m16n8k64 .u4/.s4 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.7-A.png)
 
 各线程持有的片段布局如下图所示：
 
-![sparse m16n8k64 .u4/.s4 的 A 矩阵片段布局](../../all/7.8/images/mma/fig-9.7.13.5.2.7-A.png)
+![sparse m16n8k64 .u4/.s4 的 A 矩阵片段布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.7-A.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -6487,7 +6487,7 @@ lastcol = firstcol + 15
 
 metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每两个 2-bit 向量保存矩阵 A 中一个 8 宽块的四个非零元素索引，如下所示：
 
-![sparse m16n8k64 .u4/.s4 的 metadata 布局](../../all/7.8/images/mma/fig-9.7.13.5.2.7-metadata.png)
+![sparse m16n8k64 .u4/.s4 的 metadata 布局](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.7-metadata.png)
 
 #### 9.7.13.5.2.8. Matrix Fragments for sparse mma.m16n8k128 with .u4/.s4 integer type
 
@@ -6499,13 +6499,13 @@ metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每两个 2-b
 
 A 的片段组成如下表所示：
 
-![sparse m16n8k128 .u4/.s4 的 A 片段](../../all/7.8/images/mma/table-9.7.13.5.2.8-A.png)
+![sparse m16n8k128 .u4/.s4 的 A 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.8-A.png)
 
 各线程持有的片段布局分两张图给出，分别对应第 0–63 列和第 64–127 列：
 
-![sparse m16n8k128 .u4/.s4 的 A 矩阵片段布局（第 0–63 列）](../../all/7.8/images/mma/fig-9.7.13.5.2.8-A1.png)
+![sparse m16n8k128 .u4/.s4 的 A 矩阵片段布局（第 0–63 列）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.8-A1.png)
 
-![sparse m16n8k128 .u4/.s4 的 A 矩阵片段布局（第 64–127 列）](../../all/7.8/images/mma/fig-9.7.13.5.2.8-A2.png)
+![sparse m16n8k128 .u4/.s4 的 A 矩阵片段布局（第 64–127 列）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.8-A2.png)
 
 行、列坐标可按下面的公式计算：
 
@@ -6528,17 +6528,17 @@ lastcol = firstcol + 15
 
 B 的片段组成如下表所示：
 
-![sparse m16n8k128 .u4/.s4 的 B 片段](../../all/7.8/images/mma/table-9.7.13.5.2.8-B.png)
+![sparse m16n8k128 .u4/.s4 的 B 片段](../../all_in_one/7.8/images/mma/table-9.7.13.5.2.8-B.png)
 
 各线程持有的片段布局按行段分四张图给出：
 
-![sparse m16n8k128 .u4/.s4 的 B 矩阵片段布局（第 0–31 行）](../../all/7.8/images/mma/fig-9.7.13.5.2.8-B1.png)
+![sparse m16n8k128 .u4/.s4 的 B 矩阵片段布局（第 0–31 行）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.8-B1.png)
 
-![sparse m16n8k128 .u4/.s4 的 B 矩阵片段布局（第 32–63 行）](../../all/7.8/images/mma/fig-9.7.13.5.2.8-B2.png)
+![sparse m16n8k128 .u4/.s4 的 B 矩阵片段布局（第 32–63 行）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.8-B2.png)
 
-![sparse m16n8k128 .u4/.s4 的 B 矩阵片段布局（第 64–95 行）](../../all/7.8/images/mma/fig-9.7.13.5.2.8-B3.png)
+![sparse m16n8k128 .u4/.s4 的 B 矩阵片段布局（第 64–95 行）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.8-B3.png)
 
-![sparse m16n8k128 .u4/.s4 的 B 矩阵片段布局（第 96–127 行）](../../all/7.8/images/mma/fig-9.7.13.5.2.8-B4.png)
+![sparse m16n8k128 .u4/.s4 的 B 矩阵片段布局（第 96–127 行）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.8-B4.png)
 
 累加器 C、D 的片段与“Matrix Fragments for mma.m16n8k64”一节的布局相同。
 
@@ -6546,9 +6546,9 @@ B 的片段组成如下表所示：
 
 metadata 是一个 `.b32` 寄存器，包含 16 个 2-bit 向量，每两个 2-bit 向量保存矩阵 A 中一个 8 宽块的四个非零元素索引。metadata 布局按列段分两张图给出：
 
-![sparse m16n8k128 .u4/.s4 的 metadata 布局（第 0–63 列）](../../all/7.8/images/mma/fig-9.7.13.5.2.8-metadata1.png)
+![sparse m16n8k128 .u4/.s4 的 metadata 布局（第 0–63 列）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.8-metadata1.png)
 
-![sparse m16n8k128 .u4/.s4 的 metadata 布局（第 64–127 列）](../../all/7.8/images/mma/fig-9.7.13.5.2.8-metadata2.png)
+![sparse m16n8k128 .u4/.s4 的 metadata 布局（第 64–127 列）](../../all_in_one/7.8/images/mma/fig-9.7.13.5.2.8-metadata2.png)
 
 
 #### 9.7.13.5.3. Multiply-and-Accumulate Instruction: mma.sp

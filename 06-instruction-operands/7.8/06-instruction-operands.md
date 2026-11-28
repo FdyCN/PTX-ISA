@@ -133,19 +133,19 @@ ALU的操作指令必须声明在`.reg`寄存器空间，并且大多数情况�
 
 其中如果转换到浮点数的时候，源操作数的大小超过了浮点数能表示的最大值，那么会直接被表示为浮点数的最大值。（如IEEE`f32`和`f64`最大值表示为Inf，而`fp16`约为131,000？手册中是`~13100`）
 
-![Table13](../../all/7.8/images/table13.png)
+![Table13](../../all_in_one/7.8/images/table13.png)
 
 ### 6.5.2.  Rounding Modifiers
 在转换指令中可能会需要表明**舍入修饰符(rounding modifier)**，其中整型和浮点型都分别有四种和五种rounding modifier。
 
 浮点型如下表所示：
-![Table14](../../all/7.8/images/table14.png)
+![Table14](../../all_in_one/7.8/images/table14.png)
 
 PS: "LSB" -- "least significant bit(最低有效位)"。
 "rounds to nearest even"应该是，如：`1.5`这种距离1和2距离相近的情况下，我们会舍入到偶数2。
 
 整型如下表所示：
-![Table15](../../all/7.8/images/table15.png)
+![Table15](../../all_in_one/7.8/images/table15.png)
 
 ## 6.6.  Operand Costs
 不同的状态空间中的操作指令会有着不同的速度，比如寄存器的操作指令是最快的，而全局空间的操作指令是最慢的。
@@ -156,5 +156,5 @@ PS: "LSB" -- "least significant bit(最低有效位)"。
 3. ....
 
 下表大致估计了各个状态空间指令的时钟周期：
-![Table16](../../all/7.8/images/table16.png)
+![Table16](../../all_in_one/7.8/images/table16.png)
 
