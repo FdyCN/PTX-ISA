@@ -27,7 +27,7 @@
 ## PTX ISA 9.5（翻译中）
 
 - 进度：[9.5 翻译状态](9.5/README.md)
-- 已完成：第 1–8 章
+- 已完成：第 1–9 章
 - 全文 `9.5/PTX-ISA-9.5-zh.md` 待第 5–13 章完成后生成
 
 | 章 | 标题 | 9.5 |
@@ -40,6 +40,7 @@
 | 6 | Instruction Operands | [06-instruction-operands.md](../06-instruction-operands/9.5/06-instruction-operands.md) |
 | 7 | Abstracting the ABI | [07-abstracting-the-abi.md](../07-abstracting-the-abi/9.5/07-abstracting-the-abi.md) |
 | 8 | Memory Consistency Model | [08-memory-consistency-model.md](../08-memory-consistency-model/9.5/08-memory-consistency-model.md) |
+| 9 | Instruction Set | [09-instruction-set.md](../09-instruction-set/9.5/09-instruction-set.md) |
 
 ## 维护方式
 

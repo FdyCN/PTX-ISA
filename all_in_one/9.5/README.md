@@ -12,6 +12,7 @@
 - [第 6 章 指令操作数](../../06-instruction-operands/9.5/06-instruction-operands.md)
 - [第 7 章 ABI 抽象](../../07-abstracting-the-abi/9.5/07-abstracting-the-abi.md)
 - [第 8 章 内存一致性模型](../../08-memory-consistency-model/9.5/08-memory-consistency-model.md)
+- [第 9 章 指令集](../../09-instruction-set/9.5/09-instruction-set.md)
 
 ## 说明
 
@@ -23,5 +24,4 @@
 ## 待完成
 
 
-- 第 9 章（含 WGMMA、tcgen05）；
 - 第 10–13 章。

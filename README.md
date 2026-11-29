@@ -11,7 +11,7 @@ CUDA PTX-ISA Document 中文翻译版。
 | 版本 | 状态 | 全文 |
 |---|---|---|
 | 7.8 | 已完成（第 1–12 章） | [PTX-ISA-7.8-zh.md](all_in_one/7.8/PTX-ISA-7.8-zh.md) |
-| 9.5 | 翻译中（第 1–8 章） | 完成后生成 |
+| 9.5 | 翻译中（第 1–9 章） | 完成后生成 |
 
 9.5 的进度和章节入口见 [all_in_one/9.5/README.md](all_in_one/9.5/README.md)。
 
@@ -32,7 +32,7 @@ CUDA PTX-ISA Document 中文翻译版。
 | 6 | 指令操作数 | [06-instruction-operands.md](06-instruction-operands/7.8/06-instruction-operands.md) | [06-instruction-operands.md](06-instruction-operands/9.5/06-instruction-operands.md) |
 | 7 | 应用程序二进制接口（ABI）抽象 | [07-abstracting-the-abi.md](07-abstracting-the-abi/7.8/07-abstracting-the-abi.md) | [07-abstracting-the-abi.md](07-abstracting-the-abi/9.5/07-abstracting-the-abi.md) |
 | 8 | 内存一致性模型 | [08-memory-consistency-model.md](08-memory-consistency-model/7.8/08-memory-consistency-model.md) | [08-memory-consistency-model.md](08-memory-consistency-model/9.5/08-memory-consistency-model.md) |
-| 9 | 指令集 | [09-instruction-set.md](09-instruction-set/7.8/09-instruction-set.md) | — |
+| 9 | 指令集 | [09-instruction-set.md](09-instruction-set/7.8/09-instruction-set.md) | [09-instruction-set.md](09-instruction-set/9.5/09-instruction-set.md) |
 | 10 | 特殊寄存器 | [10-special-registers.md](10-special-registers/7.8/10-special-registers.md) | — |
 | 11 | 伪指令 | [11-directives.md](11-directives/7.8/11-directives.md) | — |
 | 12 | 发行说明 | [12-release-notes.md](12-release-notes/7.8/12-release-notes.md) | — |
