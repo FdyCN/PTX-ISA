@@ -5,6 +5,7 @@
 ## 全文
 
 - [PTX-ISA-9.5-zh.md](PTX-ISA-9.5-zh.md)
+- [仓库内官方 PDF 底本](../../source/PTX-ISA-9.5.pdf)
 
 ## 分章
 

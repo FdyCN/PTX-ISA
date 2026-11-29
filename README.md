@@ -70,7 +70,7 @@ all_in_one/
 
 **PTX ISA 7.8：** 第 1–12 章已完成。
 
-**PTX ISA 9.5：** 第 1–4 章已完成，第 5–13 章待翻译。9.5 新增的 WGMMA、tcgen05、Fabric、Tensors 等章节会按 9.5 原结构补入。
+**PTX ISA 9.5：** 第 1–13 章已完成。
 
 原文档的 Notices 不纳入正文翻译。
 
@@ -84,10 +84,11 @@ all_in_one/
 
 **PTX ISA 9.5：**
 
+- [仓库内 PDF 底本](source/PTX-ISA-9.5.pdf)
 - [官方 HTML](https://docs.nvidia.com/cuda/parallel-thread-execution/index.html)
 - [官方 PDF](https://docs.nvidia.com/cuda/pdf/ptx_isa_9.5.pdf)
 
-7.8 的 PDF 已入库到 `source/`；9.5 的 PDF 约 31 MB，暂未入库。文档版权归 NVIDIA 所有，仓库内内容仅作翻译对照。
+7.8 与 9.5 的 PDF 均已入库到 `source/`（9.5 约 30 MB），校验信息见 [source/README.md](source/README.md)。文档版权归 NVIDIA 所有，仓库内内容仅作翻译对照。
 
 ## 维护方式
 

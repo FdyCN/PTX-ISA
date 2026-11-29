@@ -6,7 +6,8 @@
 
 - [PTX ISA 7.8](7.8/PTX-ISA-7.8-zh.md)（11,619 行，229 张图片引用）
 - [PTX ISA 9.5](9.5/PTX-ISA-9.5-zh.md)（18,553 行，597 张图片引用）
-- [官方 PDF 底本](../source/PTX-ISA-7.8.pdf)
+- [PTX ISA 7.8 PDF 底本](../source/PTX-ISA-7.8.pdf)
+- [PTX ISA 9.5 PDF 底本](../source/PTX-ISA-9.5.pdf)
 
 ## 分章版本
 
