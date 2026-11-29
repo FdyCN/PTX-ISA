@@ -24,9 +24,22 @@
 | 11 | Directives | [11-directives.md](../11-directives/7.8/11-directives.md) |
 | 12 | Release Notes | [12-release-notes.md](../12-release-notes/7.8/12-release-notes.md) |
 
+## PTX ISA 9.5（翻译中）
+
+- 进度：[9.5 翻译状态](9.5/README.md)
+- 已完成：第 1–4 章
+- 全文 `9.5/PTX-ISA-9.5-zh.md` 待第 5–13 章完成后生成
+
+| 章 | 标题 | 9.5 |
+|---|---|---|
+| 1 | Introduction | [01-introduction.md](../01-introduction/9.5/01-introduction.md) |
+| 2 | Programming Model | [02-programming-model.md](../02-programming-model/9.5/02-programming-model.md) |
+| 3 | PTX Machine Model | [03-ptx-machine-model.md](../03-ptx-machine-model/9.5/03-ptx-machine-model.md) |
+| 4 | Syntax | [04-syntax.md](../04-syntax/9.5/04-syntax.md) |
+
 ## 维护方式
 
 1. 修改根目录 `README.md`（当前工作稿）；
-2. 按 `# Chapter N.` 拆分到 `<章节目录>/7.8/NN-<slug>.md`；
-3. 全文快照写入 `all_in_one/7.8/PTX-ISA-7.8-zh.md`；
-4. 新增截图统一放到 `all_in_one/7.8/images/`，全文用 `./images/`，分章用 `../../all_in_one/7.8/images/`。
+2. 按 `# Chapter N.` 拆分到 `<章节目录>/<版本>/NN-<slug>.md`；
+3. 全文快照写入 `all_in_one/<版本>/PTX-ISA-<版本>-zh.md`；
+4. 新增截图统一放到 `all_in_one/<版本>/images/`，全文用 `./images/`，分章用 `../../all_in_one/<版本>/images/`。
