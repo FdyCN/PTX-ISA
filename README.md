@@ -11,7 +11,7 @@ CUDA PTX-ISA Document 中文翻译版。
 | 版本 | 状态 | 全文 |
 |---|---|---|
 | 7.8 | 已完成（第 1–12 章） | [PTX-ISA-7.8-zh.md](all_in_one/7.8/PTX-ISA-7.8-zh.md) |
-| 9.5 | 翻译中（第 1–4 章） | 完成后生成 |
+| 9.5 | 翻译中（第 1–4、6–8 章；第 5 章待补） | 完成后生成 |
 
 9.5 的进度和章节入口见 [all_in_one/9.5/README.md](all_in_one/9.5/README.md)。
 
@@ -29,9 +29,9 @@ CUDA PTX-ISA Document 中文翻译版。
 | 3 | PTX 机器模型 | [03-ptx-machine-model.md](03-ptx-machine-model/7.8/03-ptx-machine-model.md) | [03-ptx-machine-model.md](03-ptx-machine-model/9.5/03-ptx-machine-model.md) |
 | 4 | 语法 | [04-syntax.md](04-syntax/7.8/04-syntax.md) | [04-syntax.md](04-syntax/9.5/04-syntax.md) |
 | 5 | 状态空间、类型和变量 | [05-state-spaces-types-and-variables.md](05-state-spaces-types-and-variables/7.8/05-state-spaces-types-and-variables.md) | — |
-| 6 | 指令操作数 | [06-instruction-operands.md](06-instruction-operands/7.8/06-instruction-operands.md) | — |
-| 7 | 应用程序二进制接口（ABI）抽象 | [07-abstracting-the-abi.md](07-abstracting-the-abi/7.8/07-abstracting-the-abi.md) | — |
-| 8 | 内存一致性模型 | [08-memory-consistency-model.md](08-memory-consistency-model/7.8/08-memory-consistency-model.md) | — |
+| 6 | 指令操作数 | [06-instruction-operands.md](06-instruction-operands/7.8/06-instruction-operands.md) | [06-instruction-operands.md](06-instruction-operands/9.5/06-instruction-operands.md) |
+| 7 | 应用程序二进制接口（ABI）抽象 | [07-abstracting-the-abi.md](07-abstracting-the-abi/7.8/07-abstracting-the-abi.md) | [07-abstracting-the-abi.md](07-abstracting-the-abi/9.5/07-abstracting-the-abi.md) |
+| 8 | 内存一致性模型 | [08-memory-consistency-model.md](08-memory-consistency-model/7.8/08-memory-consistency-model.md) | [08-memory-consistency-model.md](08-memory-consistency-model/9.5/08-memory-consistency-model.md) |
 | 9 | 指令集 | [09-instruction-set.md](09-instruction-set/7.8/09-instruction-set.md) | — |
 | 10 | 特殊寄存器 | [10-special-registers.md](10-special-registers/7.8/10-special-registers.md) | — |
 | 11 | 伪指令 | [11-directives.md](11-directives/7.8/11-directives.md) | — |
