@@ -5,6 +5,7 @@
 ## 完整版本
 
 - [PTX ISA 7.8](7.8/PTX-ISA-7.8-zh.md)（11,619 行，229 张图片引用）
+- [PTX ISA 9.5](9.5/PTX-ISA-9.5-zh.md)（18,553 行，597 张图片引用）
 - [官方 PDF 底本](../source/PTX-ISA-7.8.pdf)
 
 ## 分章版本
@@ -24,11 +25,11 @@
 | 11 | Directives | [11-directives.md](../11-directives/7.8/11-directives.md) |
 | 12 | Release Notes | [12-release-notes.md](../12-release-notes/7.8/12-release-notes.md) |
 
-## PTX ISA 9.5（翻译中）
+## PTX ISA 9.5（已完成）
 
 - 进度：[9.5 翻译状态](9.5/README.md)
 - 已完成：第 1–9 章
-- 全文 `9.5/PTX-ISA-9.5-zh.md` 待第 5–13 章完成后生成
+- [9.5 中文全文](9.5/PTX-ISA-9.5-zh.md)
 
 | 章 | 标题 | 9.5 |
 |---|---|---|
@@ -41,6 +42,10 @@
 | 7 | Abstracting the ABI | [07-abstracting-the-abi.md](../07-abstracting-the-abi/9.5/07-abstracting-the-abi.md) |
 | 8 | Memory Consistency Model | [08-memory-consistency-model.md](../08-memory-consistency-model/9.5/08-memory-consistency-model.md) |
 | 9 | Instruction Set | [09-instruction-set.md](../09-instruction-set/9.5/09-instruction-set.md) |
+| 10 | Special Registers | [10-special-registers.md](../10-special-registers/9.5/10-special-registers.md) |
+| 11 | Directives | [11-directives.md](../11-directives/9.5/11-directives.md) |
+| 12 | `.pragma` Strings | [12-pragma-strings.md](../12-pragma-strings/9.5/12-pragma-strings.md) |
+| 13 | Release Notes | [13-release-notes.md](../13-release-notes/9.5/13-release-notes.md) |
 
 ## 维护方式
 

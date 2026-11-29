@@ -2,7 +2,7 @@
 
 CUDA PTX-ISA Document 中文翻译版。
 
-参考 NVIDIA 官方文档 [Parallel Thread Execution ISA](https://docs.nvidia.com/cuda/parallel-thread-execution/index.html) 进行翻译学习。目前 **PTX ISA 7.8** 已完成全量翻译，**PTX ISA 9.5** 正在按新结构翻译。
+参考 NVIDIA 官方文档 [Parallel Thread Execution ISA](https://docs.nvidia.com/cuda/parallel-thread-execution/index.html) 进行翻译学习。目前 **PTX ISA 7.8** 与 **PTX ISA 9.5** 均已完成全量翻译。
 
 翻译时会记录学习过程，部分内容经过提炼并加入个人理解；指令名、类型名和代码保留英文。
 
@@ -11,13 +11,14 @@ CUDA PTX-ISA Document 中文翻译版。
 | 版本 | 状态 | 全文 |
 |---|---|---|
 | 7.8 | 已完成（第 1–12 章） | [PTX-ISA-7.8-zh.md](all_in_one/7.8/PTX-ISA-7.8-zh.md) |
-| 9.5 | 翻译中（第 1–9 章） | 完成后生成 |
+| 9.5 | 已完成（第 1–13 章） | [PTX-ISA-9.5-zh.md](all_in_one/9.5/PTX-ISA-9.5-zh.md) |
 
 9.5 的进度和章节入口见 [all_in_one/9.5/README.md](all_in_one/9.5/README.md)。
 
 ## 完整版
 
 - [PTX ISA 7.8 中文全文](all_in_one/7.8/PTX-ISA-7.8-zh.md)
+- [PTX ISA 9.5 中文全文](all_in_one/9.5/PTX-ISA-9.5-zh.md)
 - [归档索引](all_in_one/README.md)
 
 ## 分章导航
@@ -33,11 +34,12 @@ CUDA PTX-ISA Document 中文翻译版。
 | 7 | 应用程序二进制接口（ABI）抽象 | [07-abstracting-the-abi.md](07-abstracting-the-abi/7.8/07-abstracting-the-abi.md) | [07-abstracting-the-abi.md](07-abstracting-the-abi/9.5/07-abstracting-the-abi.md) |
 | 8 | 内存一致性模型 | [08-memory-consistency-model.md](08-memory-consistency-model/7.8/08-memory-consistency-model.md) | [08-memory-consistency-model.md](08-memory-consistency-model/9.5/08-memory-consistency-model.md) |
 | 9 | 指令集 | [09-instruction-set.md](09-instruction-set/7.8/09-instruction-set.md) | [09-instruction-set.md](09-instruction-set/9.5/09-instruction-set.md) |
-| 10 | 特殊寄存器 | [10-special-registers.md](10-special-registers/7.8/10-special-registers.md) | — |
-| 11 | 伪指令 | [11-directives.md](11-directives/7.8/11-directives.md) | — |
-| 12 | 发行说明 | [12-release-notes.md](12-release-notes/7.8/12-release-notes.md) | — |
+| 10 | 特殊寄存器 | [10-special-registers.md](10-special-registers/7.8/10-special-registers.md) | [10-special-registers.md](10-special-registers/9.5/10-special-registers.md) |
+| 11 | 伪指令 | [11-directives.md](11-directives/7.8/11-directives.md) | [11-directives.md](11-directives/9.5/11-directives.md) |
+| 12 | 发行说明 / `.pragma` 字符串 | [12-release-notes.md](12-release-notes/7.8/12-release-notes.md) | [12-pragma-strings.md](12-pragma-strings/9.5/12-pragma-strings.md) |
+| 13 | 发行说明（9.5） | — | [13-release-notes.md](13-release-notes/9.5/13-release-notes.md) |
 
-9.5 的章节编号与 7.8 不同：9.5 第 12 章是 `.pragma` 字符串说明，第 13 章才是发行说明；对应章节会在后续批次补入。
+9.5 的章节编号与 7.8 不同：9.5 第 12 章是 `.pragma` 字符串说明，第 13 章才是发行说明。
 
 ## 目录结构
 

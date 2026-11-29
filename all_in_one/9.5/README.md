@@ -1,8 +1,12 @@
 # PTX ISA 9.5 中文翻译
 
-状态：进行中。
+状态：已完成（第 1–13 章）。
 
-## 已完成
+## 全文
+
+- [PTX-ISA-9.5-zh.md](PTX-ISA-9.5-zh.md)
+
+## 分章
 
 - [第 1 章 引言](../../01-introduction/9.5/01-introduction.md)
 - [第 2 章 编程模型](../../02-programming-model/9.5/02-programming-model.md)
@@ -13,15 +17,16 @@
 - [第 7 章 ABI 抽象](../../07-abstracting-the-abi/9.5/07-abstracting-the-abi.md)
 - [第 8 章 内存一致性模型](../../08-memory-consistency-model/9.5/08-memory-consistency-model.md)
 - [第 9 章 指令集](../../09-instruction-set/9.5/09-instruction-set.md)
+- [第 10 章 特殊寄存器](../../10-special-registers/9.5/10-special-registers.md)
+- [第 11 章 伪指令](../../11-directives/9.5/11-directives.md)
+- [第 12 章 `.pragma` 字符串](../../12-pragma-strings/9.5/12-pragma-strings.md)
+- [第 13 章 发行说明](../../13-release-notes/9.5/13-release-notes.md)
 
 ## 说明
 
 - 9.5 目标是完整、自包含的全量翻译，不依赖 7.8 阅读；
 - 内部翻译时会复用 7.8 的译文作为参考，但交付文件按 9.5 的章节结构重新组织；
 - 截图统一放在 `all_in_one/9.5/images/`；
-- 全文 `all_in_one/9.5/PTX-ISA-9.5-zh.md` 等 13 章内容全部完成后生成。
-
-## 待完成
+- 全文见 `all_in_one/9.5/PTX-ISA-9.5-zh.md`。
 
 
-- 第 10–13 章。
